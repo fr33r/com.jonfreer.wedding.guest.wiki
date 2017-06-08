@@ -23,7 +23,7 @@ Domain-driven design is utilized heavily within this microservice. Below is some
 
 ### Tools
 
-The build tool of choice is [Apache Maven](https://maven.apache.org).
+The build tool of choice is [Apache Maven](https://maven.apache.org). This codebase was based off of the [jersey-quickstart-webapp (v2.26-b03)](https://mvnrepository.com/artifact/org.glassfish.jersey.archetypes/jersey-quickstart-webapp/2.26-b03) archetype.
 
 ## Test
 
