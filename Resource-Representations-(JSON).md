@@ -2,7 +2,7 @@ Trying to find out what the resource representations look like? Here is a compre
 
 ### Content Negotiation
 
-In order to utilize JSON when interacting with microservice, the client must adhere to the content negotiation standards discussed in RFC2616 for HTTP 1.1. In short, the client must provide a value of `application/json` for the HTTP `Accept` header to communicate to the microservice that it wants response bodies in JSON format. Also, for requests that include a content body, the client must provide a value of `application/json` for the `Content-Type` HTTP header, which communicates that the client is sending an HTTP request body in the format of JSON.
+In order to utilize JSON when interacting with microservice, the client must adhere to the content negotiation standards discussed in [RFC2616](https://www.ietf.org/rfc/rfc2616.txt) for HTTP 1.1. In short, the client must provide a value of `application/json` for the HTTP `Accept` header to communicate to the microservice that it wants response bodies in JSON format. Also, for requests that include a content body, the client must provide a value of `application/json` for the `Content-Type` HTTP header, which communicates that the client is sending an HTTP request body in the format of JSON.
 
 ## GET /guests/
 
