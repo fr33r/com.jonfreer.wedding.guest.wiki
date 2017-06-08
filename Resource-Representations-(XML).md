@@ -21,6 +21,7 @@ If multiple query string parameters are provided, a logical `AND` is performed a
 ### Example Response `200 OK`:
 
 ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <guests>
 	<guest>
 	    <description>Groom</description>
@@ -123,6 +124,7 @@ Creates a new guest resource based off of the representation provided, and appen
 ### Example Response `201 Created`
 
 ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <guest>
     <description>Guest</description>
     <givenName>Jonny</givenName>
