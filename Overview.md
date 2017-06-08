@@ -1,6 +1,6 @@
 ## Domain-Driven Design
 
-Domain-driven design is utilized heavily within the backend Java JAX-RS 2.0 API. Below is some insight into the various domain-driven design elements for this application.
+Domain-driven design is utilized heavily within this microservice. Below is some insight into the various domain-driven design elements for this application.
 
 ### Ubiquitous Language
 
