@@ -20,7 +20,7 @@ If multiple query string parameters are provided, a logical `AND` is performed a
 
 ### Example Response `200 OK`:
 
-```json
+```xml
 <guests>
 	<guest>
 	    <description>Groom</description>
@@ -67,7 +67,7 @@ Replaces the state of the guest with the `id` specified to the provided represen
 
 ### Example Request
 
-```json
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <guest>
     <description>Groom</description>
@@ -86,7 +86,7 @@ Replaces the state of the guest with the `id` specified to the provided represen
 
 ### Example Response `200 OK`
 
-```json
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <guest>
     <description>Groom</description>
@@ -109,7 +109,7 @@ Creates a new guest resource based off of the representation provided, and appen
 
 ### Example Request
 
-```json
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <guest>
     <description>Groom</description>
@@ -122,7 +122,7 @@ Creates a new guest resource based off of the representation provided, and appen
 
 ### Example Response `201 Created`
 
-```json
+```xml
 <guest>
     <description>Guest</description>
     <givenName>Jonny</givenName>
