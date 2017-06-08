@@ -2,7 +2,7 @@ Trying to find out what the resource representations look like? Here is a compre
 
 ### Content Negotiation
 
-In order to utilize JSON when interacting with microservice, the client must adhere to the content negotiation standards discussed in [RFC2616](https://www.ietf.org/rfc/rfc2616.txt) for HTTP 1.1. In short, the client must provide a value of `application/json` for the HTTP `Accept` header to communicate to the microservice that it wants response bodies in JSON format. Also, for requests that include a content body, the client must provide a value of `application/json` for the `Content-Type` HTTP header, which communicates that the client is sending an HTTP request body in the format of JSON.
+In order to utilize JSON when interacting with the microservice, the client must adhere to the content negotiation standards discussed in [RFC2616](https://www.ietf.org/rfc/rfc2616.txt) for HTTP 1.1. In short, the client must provide a value of `application/json` for the HTTP `Accept` header to communicate to the microservice that it wants response bodies in JSON format. Also, for requests that include a content body, the client must provide a value of `application/json` for the `Content-Type` HTTP header, which communicates that the client is sending an HTTP request body in the format of JSON.
 
 ## GET /guests/
 
@@ -16,7 +16,7 @@ Below are the possible query string parameters:
 - `OPTIONAL` `surName` -  Matches all guests that have this surname.
 - `OPTIONAL` `inviteCode` - Matches all guests that have this invite code.
 
-If multiple query string parameters are provided, a logical `AND` is performed across all parameters. For example, if the `givenName` and `surName` query string parameters were both provided, only guests that have a given name **and** surname that match the values of the query string parameters will be returned. If no query string parameters are provided, all guests are returned.
+If multiple query string parameters are provided, a logical `AND` is performed across all parameters. For example, if the `givenName` and `surName` query string parameters are both provided, only guests that have a given name **and** surname that match the values of the query string parameters will be returned. If no query string parameters are provided, all guests are returned.
 
 ### Example Response `200 OK`:
 
